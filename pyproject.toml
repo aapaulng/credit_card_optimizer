@@ -1,0 +1,15 @@
+[project]
+name = "cc-recommender"
+version = "0.1.0"
+description = "Credit card recommendation engine using LP + Streamlit UI"
+authors = [{name="Paul Ng"}]
+dependencies = [
+    "streamlit",
+    "pulp"
+]
+
+[project.scripts]
+cc-recommender = "cc_spend_and_recommendations.cli:main"
+
+[tool.setuptools.package-data]
+cc-recommender = ["configs/*.json", "configs/*.yaml"]
