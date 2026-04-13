@@ -1,0 +1,10 @@
+categories_that_must_spend_as_whole: []
+categories_that_cant_go_others:
+  - topup
+categories_that_can_stack:
+  ewallet:
+    - grab
+    - lazada
+    - shopee
+    - boost
+    - tng
